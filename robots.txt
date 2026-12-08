@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://fkstudio.ie/sitemap.xml
